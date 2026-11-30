@@ -1,0 +1,6 @@
+{
+  "name": "BRAND NFC",
+  "description": "WebGL curved-gallery experiments hub with a refractive glass rim and drifting RGB edge lights.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
